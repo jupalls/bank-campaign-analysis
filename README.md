@@ -8,8 +8,8 @@ Which clients will subscribe to a term deposit after a telephone marketing call?
 The bank sells long-term deposits by phone, and only about 11% of calls end in a sale. The goal is a model that ranks clients by their likelihood of subscribing, so the call center can reach most buyers with far fewer calls. In nut shell how to improve convrsion rate of deposits with far fewer calls. 
 
 ## Data
-UCI Bank Marketing dataset (`data/bank-additional-full.csv`): 41,188 contacts from 17 campaigns run between May 2008 and November 2010, with 20 features covering client details, contact history and economic indicators. Source paper: [Moro, Laureano and Cortez (2011)](docs/CRISP-DM-BANK.pdf). 
-Feature descriptions are in the following file:  `data/bank-additional-names.txt`.
+UCI Bank Marketing dataset (`data/bank-additional-full.csv`): 41,188 contacts from 17 campaigns run between May 2008 and November 2010, with 20 features covering client details, contact history and economic indicators. 
+
 
 ## Approach
 1. Cleaned the data (12 duplicates removed from dataset, `unknown` kept as a category, `pdays=999` found to be a mixed placeholder, so a "previously contacted" flag is built from `previous > 0` instead).
