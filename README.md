@@ -34,10 +34,10 @@ UCI Bank Marketing dataset (`data/bank-additional-full.csv`): 41,188 contacts fr
  
  Subscriptions are also concentrated in periods of low interest rates, and in March, September, October and December.
 
-### Recommendations
+# Recommendations
 Call in model-score order, re-contact past successes first, prioritize mobile numbers, rebalance volume away from low-yield months (especially May), tailor offers to students and clients 60 and over, and cap repeat attempts. Next steps are an A/B pilot, choosing the call cut-off from call cost versus deposit value, trying gradient boosting, and validating on later periods. The notebook covers these and the limitations in detail.
 
-## Repository structure
+# Repository structure
 ```
 ├── README.md
 ├── requirements.txt
