@@ -21,12 +21,18 @@ UCI Bank Marketing dataset (`data/bank-additional-full.csv`): 41,188 contacts fr
 
 # Summary of findings
  Baseline: always predicting "no" is 88.7% accurate but finds no buyers, so accuracy is a poor yardstick here.
+ 
  Client details alone are weak: all tuned models reach only about 0.65 ROC-AUC.
+ 
  Contact, history and economic features help a lot: ROC-AUC rises to about 0.78–0.81 for every model. Cross-validated and test scores agree, so the results are stable.
+ 
  Model Recommendation : Tuned logistic regression on the extended features (cross validated ROC-AUC 0.79, test 0.80). It was within about 0.01–0.02 AUC of the decision tree and KNN, trains instantly and is easy to explain. SVM was the slowest by far (about 30 seconds versus under a second).
+ 
  Business impact: Top 10% of clients by model score subscribed at 50% (versus 11% overall), and the top 20% contained about 65% of all buyers.
+ 
  Who subscribes: Clients with a previous successful campaign (65%), students (31%), retirees (25%), clients aged 60 and over (about 40%) and cellular contacts (15% versus 5% for landline). 
-Subscriptions are also concentrated in periods of low interest rates, and in March, September, October and December.
+ 
+ Subscriptions are also concentrated in periods of low interest rates, and in March, September, October and December.
 
 ### Recommendations
 Call in model-score order, re-contact past successes first, prioritize mobile numbers, rebalance volume away from low-yield months (especially May), tailor offers to students and clients 60 and over, and cap repeat attempts. Next steps are an A/B pilot, choosing the call cut-off from call cost versus deposit value, trying gradient boosting, and validating on later periods. The notebook covers these and the limitations in detail.
